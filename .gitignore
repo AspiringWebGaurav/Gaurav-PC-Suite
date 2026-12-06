@@ -1,0 +1,15 @@
+node_modules/
+target/
+dist/
+.local/
+.env*
+!.env.example
+*.local
+.vault_attempts
+*.key
+*.pem
+*.keystore
+*.jks
+*.exe
+*.msi
+*.log
